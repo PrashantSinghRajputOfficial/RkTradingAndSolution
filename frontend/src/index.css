@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #000814;
+  --color-navy-900: #010e26;
+  --color-navy-800: #021b45;
+  --color-navy-700: #062862;
+  --color-navy-600: #0b3580;
+  --color-navy-500: #1044a3;
+  --color-navy-400: #1a5cce;
+  --color-gold-300: #f3e5ab;
+  --color-gold-400: #e5c158;
+  --color-gold-500: #d4af37;
+  --color-gold-600: #b39227;
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+}
+
+/* Custom premium classes */
+.glass-card {
+  background: rgba(2, 27, 69, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.glass-card-hover:hover {
+  background: rgba(2, 27, 69, 0.6);
+  border-color: rgba(212, 175, 55, 0.35);
+  box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.15);
+}
+
+.glass-card-light {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(2, 27, 69, 0.08);
+}
+
+.glass-card-light-hover:hover {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(2, 27, 69, 0.15);
+  box-shadow: 0 10px 35px -10px rgba(2, 27, 69, 0.08);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #ffffff 10%, #d4af37 60%, #b39227 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-navy {
+  background: linear-gradient(135deg, #021b45 30%, #0b3580 70%, #1044a3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Custom scrollbar for premium look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000814;
+}
+::-webkit-scrollbar-thumb {
+  background: #062862;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Smooth scrolling and base styling overrides */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
